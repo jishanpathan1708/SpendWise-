@@ -1,0 +1,497 @@
+/* =====================================
+   SPENDWISE - PREMIUM DESIGN
+   Custom Background Image Version
+===================================== */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY AND BACKGROUND IMAGE */
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.18),
+            rgba(255, 255, 255, 0.18)
+        ),
+        url("images/background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 45px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #6750e8;
+    letter-spacing: -1px;
+}
+
+/* PROFILE */
+.profile {
+    background: rgba(255, 255, 255, 0.78);
+    padding: 12px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    user-select: none;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 15px rgba(80, 70, 150, 0.08);
+    transition: 0.3s;
+}
+
+.profile:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+/* WELCOME */
+.welcome {
+    margin-bottom: 25px;
+}
+
+.welcome h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+    color: #25204a;
+}
+
+.welcome p {
+    color: #666;
+}
+
+/* SUMMARY CARDS */
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    padding: 28px;
+    border-radius: 20px;
+    color: white;
+    min-height: 145px;
+
+    box-shadow: 0 10px 25px rgba(60, 50, 120, 0.12);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(60, 50, 120, 0.18);
+}
+
+.card p {
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.card h2 {
+    font-size: 30px;
+}
+
+/* BALANCE */
+.balance {
+    background: linear-gradient(135deg, #5146e5, #2674ff);
+}
+
+/* INCOME */
+.income {
+    background: linear-gradient(135deg, #159b68, #38d39f);
+}
+
+/* EXPENSE */
+.expense {
+    background: linear-gradient(135deg, #e94b75, #ff7892);
+}
+
+/* TRANSACTIONS */
+.transactions {
+    background: rgba(255, 255, 255, 0.82);
+    margin-top: 35px;
+    padding: 28px;
+    border-radius: 20px;
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    box-shadow: 0 8px 30px rgba(80, 70, 150, 0.08);
+}
+
+/* SECTION HEADING */
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+    color: #29234f;
+}
+
+/* BUTTONS */
+button {
+    background: linear-gradient(135deg, #6750e8, #4778ff);
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(80, 70, 200, 0.2);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* ACTION BUTTONS */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* INCOME BUTTON */
+#incomeBtn {
+    background: linear-gradient(135deg, #159b68, #38c98c);
+}
+
+/* EXPENSE BUTTON */
+#expenseBtn {
+    background: linear-gradient(135deg, #536dfe, #2674ff);
+}
+
+/* RESET BUTTON */
+#resetBtn {
+    background: linear-gradient(135deg, #dc3545, #ff6478);
+}
+
+#resetBtn:hover {
+    background: #b52a37;
+}
+
+/* TRANSACTION */
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 0;
+    border-bottom: 1px solid rgba(100, 100, 150, 0.12);
+}
+
+.transaction p {
+    color: #888;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.amount {
+    color: #e85d75;
+    font-weight: bold;
+}
+
+/* EMPTY MESSAGE */
+.empty {
+    color: #888;
+    text-align: center;
+    padding: 25px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* TRANSACTION FORM */
+.transaction-form {
+    background: rgba(255, 255, 255, 0.88);
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    max-width: 500px;
+
+    box-shadow: 0 8px 25px rgba(80, 70, 150, 0.08);
+    backdrop-filter: blur(12px);
+}
+
+.transaction-form[hidden] {
+    display: none;
+}
+
+.transaction-form h3 {
+    margin-bottom: 20px;
+    color: #5146a5;
+}
+
+.transaction-form label {
+    display: block;
+    margin: 14px 0 7px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* FORM INPUTS */
+.transaction-form input,
+.transaction-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    background: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.transaction-form input:focus,
+.transaction-form select:focus {
+    border-color: #6750e8;
+    box-shadow: 0 0 0 3px rgba(103, 80, 232, 0.12);
+}
+
+/* FORM BUTTONS */
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#cancelBtn {
+    background: linear-gradient(135deg, #777, #999);
+}
+
+/* ACCOUNT MENU */
+.account-menu {
+    display: none;
+    position: absolute;
+    top: 75px;
+    right: 25px;
+    width: 260px;
+
+    background: rgba(255, 255, 255, 0.96);
+    padding: 20px;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(15px);
+
+    z-index: 9999;
+}
+
+.account-menu.show {
+    display: block;
+}
+
+.account-menu h3 {
+    margin-top: 0;
+    color: #5146a5;
+}
+
+.account-item {
+    padding: 12px;
+    margin: 8px 0;
+    background: #f3f1ff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.account-item:hover {
+    background: #e0e7ff;
+    transform: translateX(3px);
+}
+
+.account-item.active {
+    background: #dbeafe;
+    color: #5146a5;
+    font-weight: bold;
+}
+
+.account-menu button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #536dfe, #6750e8);
+    color: white;
+    cursor: pointer;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 650px) {
+
+    .container {
+        padding: 20px 15px;
+    }
+
+    header {
+        margin-bottom: 30px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h1 {
+        font-size: 24px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .card {
+        min-height: 115px;
+    }
+
+    .action-buttons {
+        flex-wrap: wrap;
+    }
+
+    .transactions {
+        padding: 20px;
+    }
+
+    .transaction-form {
+        padding: 18px;
+    }
+
+    .account-menu {
+        right: 15px;
+        width: 250px;
+    }
+}
+
+/* SMALL MOBILE SCREENS */
+@media (max-width: 380px) {
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .profile {
+        padding: 10px;
+    }
+
+    .card h2 {
+        font-size: 25px;
+    }
+
+    button {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+}
+/* ==========================================
+   SPENDWISE - PDF REPORT SECTION
+========================================== */
+
+.pdf-report-section {
+    margin: 25px 0;
+    padding: 22px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+    border: 1px solid #e5e7eb;
+}
+
+.pdf-report-section h3 {
+    margin-bottom: 8px;
+    color: #243b67;
+}
+
+.pdf-report-section p {
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.pdf-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.pdf-controls input {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+#downloadPdfBtn {
+    padding: 12px 20px;
+    background: #243b67;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#downloadPdfBtn:hover {
+    background: #365995;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .pdf-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .pdf-controls input,
+    #downloadPdfBtn {
+        width: 100%;
+    }
+
+    .pdf-report-section {
+        padding: 16px;
+    }
+}
